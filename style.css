@@ -1,0 +1,85 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f3f3f3;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 700px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+form div {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+label {
+    width: 120px;
+    font-weight: bold;
+}
+
+input, select {
+    flex: 1;
+    padding: 7px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+}
+
+button {
+    padding: 8px 18px;
+    background: #1976d2;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1em;
+    cursor: pointer;
+    margin-right: 10px;
+    margin-top: 5px;
+}
+button:hover {
+    background: #1565c0;
+}
+
+.result {
+    margin: 20px 0;
+    font-size: 1.1em;
+    padding: 10px;
+    border-radius: 4px;
+    background: #e3f2fd;
+    border: 1px solid #90caf9;
+}
+
+#historyTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+#historyTable th, #historyTable td {
+    border: 1px solid #bbb;
+    padding: 8px;
+    text-align: center;
+}
+
+#historyTable th {
+    background: #e3f2fd;
+}
+
+canvas {
+    display: block;
+    margin: 0 auto 20px auto;
+    background: #fff;
+    border: 1px solid #eee;
+    box-shadow: 0 1px 4px rgba(33,150,243,0.08);
+    border-radius: 6px;
+}

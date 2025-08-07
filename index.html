@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>BMI Kalkulačka</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>BMI Kalkulačka</h1>
+        <form id="bmiForm">
+            <div>
+                <label for="name">Jméno:</label>
+                <input type="text" id="name" required>
+            </div>
+            <div>
+                <label for="unit">Jednotky:</label>
+                <select id="unit">
+                    <option value="metric">Metrické (kg/cm)</option>
+                    <option value="imperial">Imperiální (lbs/in)</option>
+                </select>
+            </div>
+            <div>
+                <label for="weight">Váha:</label>
+                <input type="number" id="weight" min="1" step="0.1" required>
+            </div>
+            <div>
+                <label for="height">Výška:</label>
+                <input type="number" id="height" min="1" step="0.1" required>
+            </div>
+            <button type="submit">Vypočítat BMI</button>
+        </form>
+        <div id="result" class="result"></div>
+
+        <h2>Historie BMI</h2>
+        <button id="exportCSV">Exportovat CSV</button>
+        <table id="historyTable">
+            <thead>
+                <tr>
+                    <th>Datum</th>
+                    <th>Jméno</th>
+                    <th>BMI</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Dynamicky generováno -->
+            </tbody>
+        </table>
+
+        <h2>Graf vývoje BMI</h2>
+        <canvas id="bmiChart" width="600" height="300"></canvas>
+        <button id="exportPNG">Exportovat graf (PNG)</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
